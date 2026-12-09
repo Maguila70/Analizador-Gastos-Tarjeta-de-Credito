@@ -567,7 +567,7 @@ main{
   </div>
   <div class="month-chip">
     <span class="dot"></span>
-    <span id="hdr-month-label">Marzo 2026</span>
+    <span id="hdr-month-label">Ejemplo ficticio · Enero 2030</span>
   </div>
   <div class="stats-row">
     <div class="stat-pill clp"><span class="lbl">Total</span><span class="val mono" id="stat-clp">$ —</span></div>
@@ -654,11 +654,11 @@ main{
         <div style="padding-top:10px">
           <div class="field">
             <label>Clave del mes (YYYY-MM)</label>
-            <input type="text" id="save-key" value="2026-03" placeholder="YYYY-MM">
+            <input type="text" id="save-key" value="demo-2030-01" placeholder="YYYY-MM">
           </div>
           <div class="field">
             <label>Etiqueta visible</label>
-            <input type="text" id="save-label" value="Marzo 2026">
+            <input type="text" id="save-label" value="Ejemplo ficticio · Enero 2030">
           </div>
           <button class="btn primary" onclick="saveCurrent()"><span class="ico">💾</span> Guardar mes actual</button>
         </div>
@@ -835,142 +835,13 @@ function categorize(desc){
 }
 
 // ═══════════════════════════════════════════════════════════════
-// INITIAL DATA (Marzo 2026)
-// ═══════════════════════════════════════════════════════════════
+// DATOS DE DEMOSTRACIÓN — todos los movimientos son ficticios.
 const rawExpenses = [
-  {id:1,date:'02/03/26',desc:'AGUAS ANDINAS',amount:8920,cur:'CLP',cat:'Servicios'},
-  {id:2,date:'09/03/26',desc:'ENEL',amount:50069,cur:'CLP',cat:'Servicios'},
-  {id:3,date:'13/03/26',desc:'CHILQUINTA',amount:28153,cur:'CLP',cat:'Servicios'},
-  {id:4,date:'18/03/26',desc:'MOVISTAR HOGAR',amount:15108,cur:'CLP',cat:'Servicios'},
-  {id:5,date:'09/03/26',desc:'WOM',amount:55583,cur:'CLP',cat:'Servicios'},
-  {id:6,date:'02/03/26',desc:'TELEFÓNICA',amount:5000,cur:'CLP',cat:'Servicios'},
-  {id:7,date:'20/03/26',desc:'METROGAS',amount:102614,cur:'CLP',note:'Cuota 1/6 · Total $615.687',cat:'Servicios'},
-  {id:133,date:'18/03/26',desc:'GAMALE LEASING',amount:250164,cur:'CLP',cat:'Servicios'},
-  {id:8,date:'05/03/26',desc:'CONSORCIO SEGUROS',amount:58871,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:9,date:'05/03/26',desc:'HDI SEGUROS',amount:64601,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:10,date:'16/03/26',desc:'HDI SEGUROS',amount:43705,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:94,date:'05/03/26',desc:'NETFLIX',amount:15880,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:95,date:'21/02/26',desc:'YOUTUBE PREMIUM',amount:4990,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:96,date:'19/03/26',desc:'YOUTUBE PREMIUM',amount:22490,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:97,date:'21/03/26',desc:'GOOGLE PLAY',amount:6490,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:98,date:'27/02/26',desc:'GOOGLE PLAY',amount:11000,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:93,date:'16/03/26',desc:'MICROSOFT 365',amount:10490,cur:'CLP',cat:'Suscripciones y Seguros'},
-  {id:99,date:'28/02/26',desc:'OPENAI CHATGPT',amount:23.80,cur:'USD',cat:'Suscripciones y Seguros'},
-  {id:11,date:'28/02/26',desc:'EXPRESS PEDRO FONTOVA',amount:96372,cur:'CLP',cat:'Supermercado'},
-  {id:12,date:'03/03/26',desc:'EXPRESS PEDRO FONTOVA',amount:15290,cur:'CLP',cat:'Supermercado'},
-  {id:13,date:'07/03/26',desc:'EXPRESS PEDRO FONTOVA',amount:71301,cur:'CLP',cat:'Supermercado'},
-  {id:14,date:'09/03/26',desc:'EXPRESS PEDRO FONTOVA',amount:41808,cur:'CLP',cat:'Supermercado'},
-  {id:15,date:'14/03/26',desc:'EXPRESS PEDRO FONTOVA',amount:90760,cur:'CLP',cat:'Supermercado'},
-  {id:16,date:'20/03/26',desc:'EXPRESS PEDRO FONTOVA',amount:23130,cur:'CLP',cat:'Supermercado'},
-  {id:17,date:'22/03/26',desc:'EXPRESS PEDRO FONTOVA',amount:1200,cur:'CLP',cat:'Supermercado'},
-  {id:18,date:'22/03/26',desc:'EXPRESS PEDRO FONTOVA',amount:12590,cur:'CLP',cat:'Supermercado'},
-  {id:19,date:'05/03/26',desc:'EXPRESS LO CAMPINO',amount:55417,cur:'CLP',cat:'Supermercado'},
-  {id:20,date:'21/03/26',desc:'EXPRESS LO CAMPINO',amount:76960,cur:'CLP',cat:'Supermercado'},
-  {id:21,date:'28/02/26',desc:'COMERCIAL EL CAMPO',amount:16500,cur:'CLP',cat:'Supermercado'},
-  {id:22,date:'07/03/26',desc:'COMERCIAL EL CAMPO',amount:24194,cur:'CLP',cat:'Supermercado'},
-  {id:23,date:'14/03/26',desc:'COMERCIAL EL CAMPO',amount:48134,cur:'CLP',cat:'Supermercado'},
-  {id:24,date:'18/03/26',desc:'COMERCIAL EL CAMPO',amount:2081,cur:'CLP',cat:'Supermercado'},
-  {id:25,date:'18/03/26',desc:'COMERCIAL EL CAMPO',amount:6750,cur:'CLP',cat:'Supermercado'},
-  {id:26,date:'21/03/26',desc:'COMERCIAL EL CAMPO',amount:29949,cur:'CLP',cat:'Supermercado'},
-  {id:27,date:'31/12/25',desc:'COMERCIAL EL CAMPO',amount:32053,cur:'CLP',note:'Cuota 2/3 · Total $96.160',cat:'Supermercado'},
-  {id:28,date:'16/03/26',desc:'STA ISABEL',amount:2170,cur:'CLP',cat:'Supermercado'},
-  {id:29,date:'16/03/26',desc:'STA ISABEL',amount:21570,cur:'CLP',cat:'Supermercado'},
-  {id:30,date:'27/02/26',desc:'STA ISABEL',amount:19970,cur:'CLP',cat:'Supermercado'},
-  {id:31,date:'16/03/26',desc:'UNIMARC',amount:5580,cur:'CLP',cat:'Supermercado'},
-  {id:32,date:'10/03/26',desc:'UNIMARC',amount:24153,cur:'CLP',cat:'Supermercado'},
-  {id:33,date:'21/03/26',desc:'EL CASERO',amount:32230,cur:'CLP',cat:'Supermercado'},
-  {id:34,date:'21/03/26',desc:'SUPERMERCADO MALLOCO',amount:11320,cur:'CLP',cat:'Supermercado'},
-  {id:35,date:'03/03/26',desc:'PEDRO FONTOVA',amount:23800,cur:'CLP',cat:'Supermercado'},
-  {id:36,date:'10/03/26',desc:'PEDRO FONTOVA',amount:23800,cur:'CLP',cat:'Supermercado'},
-  {id:37,date:'17/03/26',desc:'PEDRO FONTOVA',amount:14550,cur:'CLP',cat:'Supermercado'},
-  {id:38,date:'10/03/26',desc:'LA JACINTA',amount:35000,cur:'CLP',cat:'Supermercado'},
-  {id:39,date:'09/03/26',desc:'ARAMCO HUECHURABA',amount:65754,cur:'CLP',cat:'Combustible'},
-  {id:40,date:'13/03/26',desc:'ARAMCO HUECHURABA',amount:65454,cur:'CLP',cat:'Combustible'},
-  {id:41,date:'28/02/26',desc:'ARAMCO HUECHURABA',amount:60000,cur:'CLP',cat:'Combustible'},
-  {id:42,date:'13/03/26',desc:'ARAMCO HUECHURABA',amount:60000,cur:'CLP',cat:'Combustible'},
-  {id:43,date:'24/03/26',desc:'ARAMCO SANTIAGO',amount:15000,cur:'CLP',cat:'Combustible'},
-  {id:44,date:'24/03/26',desc:'ARAMCO SANTIAGO',amount:30000,cur:'CLP',cat:'Combustible'},
-  {id:45,date:'06/03/26',desc:'COPEC',amount:500,cur:'CLP',cat:'Combustible'},
-  {id:46,date:'07/03/26',desc:'COPEC',amount:950,cur:'CLP',cat:'Combustible'},
-  {id:47,date:'08/03/26',desc:'COPEC',amount:700,cur:'CLP',cat:'Combustible'},
-  {id:48,date:'01/03/26',desc:'RESTAURANT FU HUA',amount:28650,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:49,date:'09/03/26',desc:'FUDO CLANDESTINA',amount:16900,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:50,date:'13/03/26',desc:'EL ROBLE',amount:49200,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:51,date:'26/02/26',desc:'CAFE BAKERY WOW',amount:13790,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:52,date:'04/03/26',desc:'STARBUCKS',amount:19000,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:53,date:'07/03/26',desc:'STARBUCKS',amount:22700,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:54,date:'09/03/26',desc:'TB COSTANERA CENTER',amount:22250,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:55,date:'09/03/26',desc:"CARL'S JR",amount:24950,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:56,date:'09/03/26',desc:'TERRAZA SAN CRISTÓBAL',amount:3300,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:57,date:'06/03/26',desc:'ESO Y PATAGUA',amount:38700,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:58,date:'14/03/26',desc:'ESO Y PATAGUA',amount:35600,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:59,date:'23/03/26',desc:'ESO Y PATAGUA',amount:39100,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:60,date:'28/02/26',desc:'RODRIGO BALAGUER',amount:30050,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:61,date:'07/03/26',desc:'RODRIGO BALAGUER',amount:16900,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:62,date:'14/03/26',desc:'RODRIGO BALAGUER',amount:21230,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:63,date:'27/02/26',desc:'ONE CUP OF COFFEE',amount:12430,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:64,date:'01/03/26',desc:"PAPA JOHN'S",amount:14340,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:65,date:'19/03/26',desc:"PAPA JOHN'S",amount:13900,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:66,date:'03/03/26',desc:"PAPA JOHN'S",amount:31240,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:67,date:'06/03/26',desc:"PAPA JOHN'S",amount:41890,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:68,date:'14/03/26',desc:'UBER EATS',amount:21300,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:69,date:'19/03/26',desc:'JUSTO',amount:35050,cur:'CLP',cat:'Restaurantes y Delivery'},
-  {id:79,date:'06/03/26',desc:'ODONTOLOGÍA',amount:150000,cur:'CLP',cat:'Deporte y Salud'},
-  {id:80,date:'06/11/25',desc:'CLÍNICA EVEREST',amount:59552,cur:'CLP',note:'Cuota 5/6 · Total $357.317',cat:'Deporte y Salud'},
-  {id:81,date:'08/11/25',desc:'CLÍNICA EVEREST',amount:27200,cur:'CLP',note:'Cuota 5/6 · Total $163.200',cat:'Deporte y Salud'},
-  {id:82,date:'21/10/25',desc:'NATURA ENERGY',amount:141865,cur:'CLP',note:'Cuota 5/6 · Total $851.191',cat:'Deporte y Salud'},
-  {id:83,date:'12/03/26',desc:'CEROGRADOS',amount:9000,cur:'CLP',cat:'Deporte y Salud'},
-  {id:84,date:'12/03/26',desc:'CEROGRADOS',amount:11500,cur:'CLP',cat:'Deporte y Salud'},
-  {id:85,date:'16/03/26',desc:'HYPNOSPA',amount:315724,cur:'CLP',cat:'Deporte y Salud'},
-  {id:86,date:'20/03/26',desc:'AHUM FARMACIA',amount:15072,cur:'CLP',cat:'Deporte y Salud'},
-  {id:118,date:'12/03/26',desc:'AVIASPORT ESPAÑA',amount:335.07,cur:'USD',note:'€284,28',cat:'Deporte y Salud'},
-  {id:119,date:'12/03/26',desc:'AVIASPORT ESPAÑA',amount:1595.57,cur:'USD',note:'€1.353,70',cat:'Deporte y Salud'},
-  {id:120,date:'13/03/26',desc:'ALTO FONTOVA PADEL',amount:2850,cur:'CLP',cat:'Deporte y Salud'},
-  {id:87,date:'14/01/26',desc:'UCHILE PREGRADO',amount:2630835,cur:'CLP',note:'Cuota 2/3 · Total $7.892.505',cat:'Educación'},
-  {id:88,date:'14/01/26',desc:'UCHILE ARANCEL',amount:72533,cur:'CLP',note:'Cuota 2/3 · Total $217.600',cat:'Educación'},
-  {id:70,date:'01/03/26',desc:'SODIMAC',amount:15433,cur:'CLP',cat:'Retail y Compras'},
-  {id:71,date:'08/03/26',desc:'SODIMAC',amount:11480,cur:'CLP',cat:'Retail y Compras'},
-  {id:72,date:'27/02/26',desc:'SODIMAC',amount:7770,cur:'CLP',cat:'Retail y Compras'},
-  {id:73,date:'08/03/26',desc:'EASY',amount:10000,cur:'CLP',cat:'Retail y Compras'},
-  {id:74,date:'27/02/26',desc:'EASY',amount:56970,cur:'CLP',cat:'Retail y Compras'},
-  {id:75,date:'01/03/26',desc:'IKEA',amount:239990,cur:'CLP',cat:'Retail y Compras'},
-  {id:76,date:'01/03/26',desc:'DIMACO',amount:6024,cur:'CLP',cat:'Retail y Compras'},
-  {id:77,date:'26/11/25',desc:'MKO HUECHURABA',amount:92323,cur:'CLP',note:'Cuota 4/6 · Total $553.940',cat:'Retail y Compras'},
-  {id:78,date:'26/11/25',desc:'FALABELLA.COM',amount:93326,cur:'CLP',note:'Cuota 3/3 · Total $279.980',cat:'Retail y Compras'},
-  {id:89,date:'06/08/24',desc:'SAMSUNG',amount:23750,cur:'CLP',note:'Cuota 19/24 · Total $569.990',cat:'Retail y Compras'},
-  {id:90,date:'06/10/25',desc:'HUAWEI',amount:18666,cur:'CLP',note:'Cuota 6/12 · Total $223.992',cat:'Retail y Compras'},
-  {id:91,date:'13/11/25',desc:'SMART DEVICE',amount:32908,cur:'CLP',note:'Cuota 4/12 · Total $394.900',cat:'Retail y Compras'},
-  {id:92,date:'16/12/25',desc:'SAMSUNG FLOW',amount:12916,cur:'CLP',note:'Cuota 3/24 · Total $309.990',cat:'Retail y Compras'},
-  {id:101,date:'07/03/26',desc:'COLLOKY',amount:39230,cur:'CLP',cat:'Retail y Compras'},
-  {id:102,date:'07/03/26',desc:'OUTLET VESPUCIO NORTE',amount:48993,cur:'CLP',cat:'Retail y Compras'},
-  {id:103,date:'16/03/26',desc:'FALABELLA',amount:9990,cur:'CLP',cat:'Retail y Compras'},
-  {id:104,date:'16/03/26',desc:'LOCAL PARQUE ARAUCO',amount:21490,cur:'CLP',cat:'Retail y Compras'},
-  {id:105,date:'28/02/26',desc:'FALABELLA.COM',amount:89980,cur:'CLP',cat:'Retail y Compras'},
-  {id:131,date:'07/03/26',desc:'LITTLE TOYS',amount:13990,cur:'CLP',cat:'Retail y Compras'},
-  {id:132,date:'02/03/26',desc:'IMPERIO 3D',amount:24990,cur:'CLP',cat:'Retail y Compras'},
-  {id:126,date:'27/02/26',desc:'PARKING LA DEHESA',amount:2850,cur:'CLP',cat:'Estacionamientos'},
-  {id:127,date:'08/03/26',desc:'PARKING ALTO LAS CONDES',amount:900,cur:'CLP',cat:'Estacionamientos'},
-  {id:128,date:'01/03/26',desc:'SABA ARAUCO',amount:2400,cur:'CLP',cat:'Estacionamientos'},
-  {id:129,date:'27/02/26',desc:'SABA ARAUCO',amount:2700,cur:'CLP',cat:'Estacionamientos'},
-  {id:130,date:'16/03/26',desc:'SABA ARAUCO KENNEDY',amount:3700,cur:'CLP',cat:'Estacionamientos'},
-  {id:100,date:'26/02/26',desc:'DUTY FREE ENTRADAS',amount:18701,cur:'CLP',cat:'Otros'},
-  {id:106,date:'17/03/26',desc:'DESPEGAR',amount:71668,cur:'CLP',cat:'Otros'},
-  {id:107,date:'19/03/26',desc:'TRAVEL TIENDA',amount:8100,cur:'CLP',cat:'Otros'},
-  {id:108,date:'19/03/26',desc:'TRAVEL DUTY FREE',amount:9400,cur:'CLP',cat:'Otros'},
-  {id:109,date:'30/03/24',desc:'TRAVEL TIENDA',amount:29333,cur:'CLP',note:'Cuota 23/24 · Total $703.980',cat:'Otros'},
-  {id:110,date:'20/02/26',desc:'CODY EXPRESS MIAMI',amount:190.80,cur:'USD',cat:'Otros'},
-  {id:111,date:'25/02/26',desc:'LIMA AIRPORT',amount:47.44,cur:'USD',cat:'Otros'},
-  {id:112,date:'25/02/26',desc:'DUTY FREE PUNTA CANA',amount:17.00,cur:'USD',cat:'Otros'},
-  {id:113,date:'05/03/26',desc:'NOVOTEL IBIS MELBOURNE',amount:11.60,cur:'USD',note:'AU$16,22',cat:'Otros'},
-  {id:114,date:'13/03/26',desc:'GROSSO MADRID',amount:64.88,cur:'USD',note:'€55,70',cat:'Otros'},
-  {id:115,date:'14/03/26',desc:'AVOLTA MAD T4S',amount:35.64,cur:'USD',note:'€30,60',cat:'Otros'},
-  {id:116,date:'13/03/26',desc:'LIDL MADRID',amount:8.09,cur:'USD',note:'€6,92',cat:'Otros'},
-  {id:117,date:'21/03/26',desc:'SOCIEDAD COMERCIAL',amount:1300,cur:'CLP',cat:'Otros'},
-  {id:121,date:'05/03/26',desc:'DUNGEON OF MAGIC',amount:7.15,cur:'USD',note:'AU$10',cat:'Otros'},
-  {id:122,date:'05/03/26',desc:'EB GAMES',amount:31.47,cur:'USD',note:'AU$44',cat:'Otros'},
-  {id:123,date:'05/03/26',desc:'COLES MELBOURNE',amount:50.29,cur:'USD',note:'AU$70,30',cat:'Otros'},
-  {id:124,date:'05/03/26',desc:'ZLR PLENTY OF GAMES',amount:28.61,cur:'USD',note:'AU$40',cat:'Otros'},
-  {id:125,date:'05/03/26',desc:'MIND GAMES MELBOURNE',amount:77.96,cur:'USD',note:'AU$109',cat:'Otros'},
+  {"id":9001,"date":"03/01/30","desc":"Ejemplo · supermercado","amount":25000,"cur":"CLP","cat":"Supermercado"},
+  {"id":9002,"date":"07/01/30","desc":"Ejemplo · restaurante","amount":12000,"cur":"CLP","cat":"Restaurantes y Delivery"},
+  {"id":9003,"date":"11/01/30","desc":"Ejemplo · servicio","amount":18000,"cur":"CLP","cat":"Servicios"},
+  {"id":9004,"date":"16/01/30","desc":"Ejemplo · estacionamiento","amount":3500,"cur":"CLP","cat":"Estacionamientos"},
+  {"id":9005,"date":"20/01/30","desc":"Ejemplo · compra en USD","amount":10,"cur":"USD","cat":"En dólares"}
 ];
 
 // ═══════════════════════════════════════════════════════════════

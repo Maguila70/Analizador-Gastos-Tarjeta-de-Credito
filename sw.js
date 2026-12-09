@@ -1,5 +1,5 @@
 // Service Worker — Analizador de Gastos TC
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.0.1';
 const APP_CACHE = 'gastos-tc-app-' + VERSION;
 const CDN_CACHE = 'gastos-tc-cdn-' + VERSION;
 
@@ -20,7 +20,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== APP_CACHE && k !== CDN_CACHE).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => (k.startsWith('gastos-tc-app-') || k.startsWith('gastos-tc-cdn-')) && k !== APP_CACHE && k !== CDN_CACHE).map(k => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
 });
